@@ -1,0 +1,1 @@
+Filters syslog entries by severity thresholds read from environment variables and prints deterministically sorted TSV lines to stdout.
