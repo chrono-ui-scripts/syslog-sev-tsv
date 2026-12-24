@@ -11,3 +11,5 @@ fn main() {
     rows.sort();
     for (s, m) in rows { println!("{s}\t{m}"); }
 }
+#[allow(dead_code)]
+fn is_flag(s: &str) -> bool { s.starts_with('-') }
